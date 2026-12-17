@@ -5,7 +5,12 @@
 # See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 # ----------------------------------------------------------------------------
 
-*                   @mdn/add-ons
-/.github/workflows/ @mdn/engineering
-/.github/CODEOWNERS @mdn/engineering
-/SECURITY.md        @mdn/engineering
+*                                 @mdn/add-ons
+/.github/workflows/               @mdn/engineering
+/.github/CODEOWNERS               @mdn/add-ons @mdn/engineering
+/.github/dependabot.yml           @mdn/add-ons @mdn/engineering
+/.github/PULL_REQUEST_TEMPLATE.md @mdn/add-ons @mdn/engineering
+/.nvmrc                           @mdn/add-ons @mdn/engineering
+/SECURITY.md                      @mdn/engineering
+/package.json                     @mdn/add-ons @mdn/engineering @mdn-bot
+/package-lock.json                @mdn/add-ons @mdn/engineering @mdn-bot
